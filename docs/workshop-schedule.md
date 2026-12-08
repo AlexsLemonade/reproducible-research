@@ -6,7 +6,7 @@ nav_title: Schedule
 Below is the schedule for the 2026 December "Reproducible Research Practices" workshop.
 This schedule is subject to minor changes but the overall content will remain the same.
 
-The workshop will take place on December 8-9, 2026 in Bala Cynwyd, PA,.
+The workshop will take place on December 8-9, 2026 in Bala Cynwyd, PA.
 
 Topics in the schedule link to the associated Google Slide deck we will present.
 
