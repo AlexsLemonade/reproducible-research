@@ -6,11 +6,13 @@ nav_title: Schedule
 Below is the schedule for the 2026 December "Reproducible Research Practices" workshop.
 This schedule is subject to minor changes but the overall content will remain the same.
 
-The workshop will take place on December 8-9, 2026 at One Bala Plaza in Bala Cynwyd, PA.
+The workshop will take place on December 8-9, 2026 in Bala Cynwyd, PA.
 
 Topics in the schedule link to the associated Google Slide deck we will present.
 
 ## Day 1: Tuesday December 8th, 9:00 AM - 5:00 PM
+
+One Bala Plaza, Room 513
 
 | Time              | Topic
 | ----------------- | ---------------------------
@@ -33,4 +35,13 @@ Topics in the schedule link to the associated Google Slide deck we will present.
 
 ## Day 2: Thursday December 9th, 9:00 AM - 2:00 PM
 
-Consultation time with the Data Lab!
+Consultation time with the Data Lab at ALSF HQ:
+
+Three Bala Plaza East 
+Suite 401
+251 St Asaphs Rd
+Bala Cynwyd, PA 19004
+
+Dream Big Conference Room
+
+Check `#2026-december-training` Slack for information about how to place your breakfast and lunch orders.

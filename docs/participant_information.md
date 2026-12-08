@@ -21,7 +21,8 @@ We will add you to the `#2026-december-training` channel.
 
 ## Workshop Location
 
-**The training workshop will be held at One Bala Plaza, 231 Saint Asaphs Road, Bala Cynwyd, PA 19004.**
+**The 1st day of the training workshop will be held at One Bala Plaza, 231 Saint Asaphs Road, Bala Cynwyd, PA 19004.**
+The optional 2nd day of the training workshop will be held at Three Bala Plaza East, 251 St Asaphs Rd, Bala Cynwyd, PA 19004.
 
 If you have trouble finding the location on the days of the event, please use Slack to direct message `Josh Shapiro`.
 
